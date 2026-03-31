@@ -1,0 +1,10 @@
+build/
+dist/
+*.exe
+*.test
+*.env
+.env*
+obsidian.toml
+data/
+*.db
+*.bolt
